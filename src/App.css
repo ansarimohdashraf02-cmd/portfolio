@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  --animate-typewriter: typing 3s ease-in forwards, blink 167ms step-end 18; 
+  --animate-typewriter: typing 3s steps(18) forwards, blink 167ms step-end 18; 
 
   @keyframes typing {
     from { width: 0 }

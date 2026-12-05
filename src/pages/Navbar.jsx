@@ -9,7 +9,7 @@ const Navbar = () => {
 
   return (  
 
-    <div className="w-full h-16 md:h-20 flex flex-col md:flex-row justify-between items-center pt-2 md:px-4 text-gray-300 relative">
+    <div className="w-full h-16 bg-[#1E293B]/80 md:h-20 flex flex-col md:flex-row justify-center md:justify-between items-center px-4 text-gray-300 relative border-4 border-[#334155] rounded-lg md:rounded-2xl">
 
         <div className="w-full md:w-auto flex items-center justify-between">
 

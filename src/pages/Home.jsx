@@ -12,7 +12,7 @@ const Home = () => {
           Hello, I'm Ashraf
         </h2>
 
-        <h1 className="text-3xl sm:text-4xl md:text-5xl xl:text-6xl py-2 font-mono text-[#8B5CF6] text-shadow-[0_0_8px_rgba(139,92,246,0.45)]">
+        <h1 className="w-fit overflow-hidden whitespace-nowrap text-3xl sm:text-4xl md:text-5xl xl:text-6xl py-2 font-mono text-[#8B5CF6] text-shadow-[0_0_8px_rgba(139,92,246,0.45)] border-r-2 px-0 border-transparent animate-typewriter">
           Frontend Developer
         </h1>
 
